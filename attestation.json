@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorfireflies",
   "repo": "NDesumeur/neodex-plugin-decor-fireflies",
-  "version": "1.0.0",
-  "sha256": "790150fd2aa0a089336c2df26283179d8ddfffd7504b90dc1adbdf5e9232f9a1",
-  "approvedAt": "2026-11-22T19:05:25.716Z",
+  "version": "1.1.0",
+  "sha256": "ab5b6e94117d973749cdd4b5a97d7cfa4f2d3a08a73fb8e52b918f1294f890d7",
+  "approvedAt": "2026-12-25T02:28:41.979Z",
   "neobase": ">=4.1.0",
-  "signature": "Ea5psa//QLTwmgJ1K+Y5d+UW8zhhtUheG/L02Obm8XZcp6zvdlP6WFATTzkkoibFEdhHTNE22E8BraEsEFf3Cw=="
+  "signature": "/K8s1EpfdvnnEUjurfz/DZvA9BThmAEnzqGWNSeGqQJ1Z2Fq6NizCzak0PrvWuBJRNDnUliWMXmLxQFg5oCYBQ=="
 }
